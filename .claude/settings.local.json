@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType Directory -Path \"C:\\\\Users\\\\fab\\\\Desktop\\\\scola\\\\elimu-web\\\\src\\\\app\\\\dashboard\\\\director\\\\students\" -Force)",
+      "PowerShell(New-Item -ItemType Directory -Path \"C:\\\\Users\\\\fab\\\\Desktop\\\\scola\\\\elimu-web\\\\src\\\\app\\\\dashboard\\\\director\\\\staff\" -Force)",
+      "PowerShell(New-Item -ItemType Directory -Path \"C:\\\\Users\\\\fab\\\\Desktop\\\\scola\\\\elimu-web\\\\src\\\\app\\\\dashboard\\\\director\\\\classes\" -Force)"
+    ]
+  }
+}
